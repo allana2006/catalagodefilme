@@ -11,12 +11,19 @@ border: 2px solid rgb(2, 31, 2);
 background-size: cover;
 background-position: 50% 75%;
 
+}
+.cabeçalho-titulo {
+color:black
 
-
-
+font-size: 100px;
+font-family:irish grover;
+background-color: rgba (229, 246, 229, 0.8);
+border: 2 px solid rgb;(20, 55, 20);
+padding: 20 px;
+padding-top 10px;
+border-radius: 5 px;
 
 }
-
 
 
 
