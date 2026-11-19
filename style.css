@@ -24,6 +24,38 @@ padding-top 10px;
 border-radius: 5 px;
 
 }
+.img-logo{ 
+ height: 48px;   
+width: auto;
+max-width: 100%;
+display: block;
+object-fit: contain;
+
+titulo-filme1
+font-size: 40px;
+line-height: 150px;
+-webkit-text-strok-color: rbg(255. 255, 255);
+-webkit-text-strock-width: 2px;
+color: black;
+front-family: "irish grover";
+align-items: center;
+margin: 0;
+margin-top: 20px;
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
 
 
 
